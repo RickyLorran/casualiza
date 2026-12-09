@@ -1,0 +1,13 @@
+Casualiza — app PWA de estatística
+
+Como instalar no celular ou no computador
+1. Hospede esta pasta em qualquer endereço HTTPS (GitHub Pages, Netlify Drop, Vercel, servidor da universidade).
+   Netlify Drop é o mais rápido: arraste a pasta inteira em https://app.netlify.com/drop
+2. Abra o endereço no Chrome/Edge (Android, Windows, Mac) ou Safari (iPhone).
+3. Use "Instalar aplicativo" no menu lateral do app, ou o menu do navegador:
+   Chrome: ⋮ > Instalar app · Safari: Compartilhar > Adicionar à Tela de Início.
+
+Depois de instalado, funciona offline. Os arquivos ficam salvos no próprio aparelho.
+
+Formato de importação: 1ª linha = títulos; 1ª coluna = Tratamento; 2ª = Repetição;
+demais colunas = dados (quantas quiser). Aceita .csv, .txt, .xlsx, .xls, .ods.
